@@ -1,0 +1,24 @@
+MUSIFLY PARA ANDROID — GENERADOR DE APK
+
+Este paquete contiene la app web y un flujo automático para compilarla como APK.
+No es todavía el APK; la compilación se realiza gratis en GitHub Actions.
+
+PASOS:
+1. Entra en https://github.com y crea una cuenta/inicia sesión.
+2. Crea un repositorio nuevo llamado musifly-android. Puedes dejarlo privado.
+3. Sube TODOS los archivos y carpetas de este ZIP al repositorio (incluida .github).
+4. Abre la pestaña Actions del repositorio.
+5. Si GitHub pide habilitar Actions, acepta.
+6. En el flujo “Build Musifly APK”, pulsa “Run workflow”.
+7. Espera a que termine en verde.
+8. Abre esa ejecución y baja el artefacto “Musifly-Android-APK”.
+9. Dentro encontrarás app-debug.apk. Descárgalo en Android y ábrelo para instalar.
+
+NOTAS IMPORTANTES:
+- La APK generada es de prueba (debug), no está publicada en Play Store.
+- Android puede pedir permiso para instalar apps desde el navegador/gestor de archivos.
+- IndexedDB y el almacenamiento local se guardan en los datos de esta app. No desinstales
+  ni borres sus datos si quieres conservar la biblioteca. Haz una copia de seguridad desde Musifly.
+- La música que añadas a la PWA del navegador no se transfiere automáticamente a esta APK:
+  son instalaciones/almacenamientos separados. Usa Exportar/Importar copia si necesitas moverla.
+- Prueba reproducción, importación de música, bloqueo de pantalla y modo offline en tu móvil.
